@@ -1,0 +1,16 @@
+{
+  "name": "agent-starter-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Runnable agent demo from AI Concepts Workshop",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@openrouter/ai-sdk-provider": "^3.0.0",
+    "ai": "^7.0.28",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "zod": "^3.23.8"
+  }
+}

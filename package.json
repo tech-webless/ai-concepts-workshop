@@ -3,15 +3,20 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -p 3002",
     "build": "next build",
+    "build:gh-pages": "GITHUB_PAGES=true NEXT_PUBLIC_BASE_PATH=/ai-concepts-workshop next build",
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
+    "@ai-sdk/react": "^4.0.31",
+    "@openrouter/ai-sdk-provider": "^3.0.0",
+    "ai": "^7.0.28",
     "next": "16.2.10",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
